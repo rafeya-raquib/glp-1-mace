@@ -1,0 +1,46 @@
+step_order,step,n,n_excluded
+1,Patients in Komodo enrollment,20599651,
+2,"Paid semaglutide/tirzepatide claim, any date",3326874,17272777
+3,Paid claim 8 Nov 2023 to 30 Nov 2025,2701553,625321
+4,"Continuous enrollment file, index before 1 Dec 2025",805317,1896236
+5,"temp_exc file, index before 1 Dec 2025",805317,0
+6,Excluded: no E66 in washout,580573,224744
+7,Excluded: no BMI code,478176,102397
+8,Excluded: BMI < 27,466288,11888
+9,Excluded: no ASCVD,125989,340299
+10,Excluded: diabetes diagnosis,29145,96844
+11,Excluded: insulin in washout,28991,154
+12,Excluded: DPP-4 inhibitor in washout,28984,7
+13,Excluded: thiazolidinedione in washout,28972,12
+14,Excluded: sulfonylurea in washout,28957,15
+15,Excluded: meglitinide in washout,28956,1
+16,Excluded: dulaglutide in washout,28629,327
+17,Excluded: exenatide in washout,28624,5
+18,Excluded: lixisenatide in washout,28624,0
+19,Excluded: tirzepatide in washout or same-day collision,27560,1064
+20,Excluded: semaglutide in washout or same-day collision,23233,4327
+21,Excluded: liraglutide in washout or same-day collision,22885,348
+22,Excluded: other obesity medication in washout or same-day collision,21594,1291
+23,Excluded: pregnancy,21399,195
+24,Excluded: ESKD,21223,176
+25,Excluded: MEN2,21052,171
+26,Excluded: medullary thyroid carcinoma,21052,0
+27,Excluded: pancreatitis,20714,338
+28,Excluded: bariatric surgery in washout,20658,56
+29,Excluded: missing age,20565,93
+30,Excluded: age < 35,19968,597
+31,Excluded: age > 84,19923,45
+32,Excluded: missing or unknown sex,19868,55
+33,Excluded: missing region,19862,6
+34,Excluded: missing insurance,19576,286
+35,Excluded: patient ID collision,19266,310
+36,Excluded: index date in 2026,19266,0
+37,Excluded: stroke in 180 days before index,18489,777
+38,Excluded: MI in 180 days before index,17875,614
+39,Excluded: conflicting indication on index date,17861,14
+40,Excluded: index drug not Wegovy/Zepbound indication,15365,2496
+41,nov28_main loaded (should equal previous step),16033,-668
+42,Excluded: index date on/after 1 Dec 2025 (03 filter),15365,668
+43,Excluded: no follow-up (days_m5 <= 0),15343,22
+44,Analytic cohort: Semaglutide,6817,
+45,Analytic cohort: Tirzepatide,8526,

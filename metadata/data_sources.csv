@@ -1,0 +1,10 @@
+source_table,content,used_for
+Pharmacy claims,"Paid pharmacy claims: patient, date of service, NDC-11, days of supply, prescriber","Index fill and exposure; baseline medications; discontinuation, switch and dose during follow-up"
+Patient enrollment,Medical and pharmacy eligibility spans and plan identifier,Continuous enrollment; end of coverage; insurance type on the index date
+Medical claim headers,"Claim date, admission date, bill type, admission type, diagnosis codes (positions 1-26), procedure codes (positions 1-25)","Inclusion and exclusion diagnoses, covariates, outcomes, claim setting"
+Medical service lines,"Service date, procedure code (CPT/HCPCS), place of service, revenue code, emergency indicator","Coronary revascularization, bariatric surgery, claim setting, emergency department visits"
+Patient summary,"Date of birth, sex, state of residence","Age, sex, US Census region"
+Patient race and ethnicity,Race and ethnicity category,Covariate
+Patient mortality,Date of death,All-cause death
+Plans,Insurance group and segment of each plan,Insurance type
+Drug reference,Generic name of each NDC,Classification of baseline and follow-up medications

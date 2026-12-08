@@ -1,0 +1,21 @@
+drug_class,role,identified_by,generic_name_contains,notes,time_window
+Statin,Covariate,generic name,VASTATIN,,365 days before index (index date excluded)
+Beta blocker,Covariate,generic name,OLOL; ALOL; ILOL,,365 days before index (index date excluded)
+Angiotensin receptor blocker,Covariate,generic name,SARTAN; SPARSENTAN,,365 days before index (index date excluded)
+Thiazide diuretic,Covariate,generic name,THIAZIDE,,365 days before index (index date excluded)
+Calcium channel blocker,Covariate,generic name,DIPINE; BEPRIDIL; DILTIAZEM; MIBEFRADIL; VERAPAMIL,,365 days before index (index date excluded)
+ACE inhibitor,Covariate,generic name,PRIL,PRILOCAINE excluded,365 days before index (index date excluded)
+Metformin,Covariate,generic name,METFORMIN,,365 days before index (index date excluded)
+SGLT2 inhibitor,Covariate,generic name,CANAGLIFLOZIN; DAPAGLIFLOZIN; EMPAGLIFLOZIN; ERTUGLIFLOZIN; BEXAGLIFLOZIN,,365 days before index (index date excluded)
+Insulin,Exclusion; incident diabetes (censor_diab),generic name,INSULIN,,365 days before index (exclusion); after index (incident diabetes)
+DPP-4 inhibitor,Exclusion; incident diabetes (censor_diab),generic name,GLIPTIN,,365 days before index (exclusion); after index (incident diabetes)
+Thiazolidinedione,Exclusion; incident diabetes (censor_diab),generic name,GLITAZONE,,365 days before index (exclusion); after index (incident diabetes)
+Sulfonylurea,Exclusion; incident diabetes (censor_diab),generic name,ACETOHEXAMIDE; CARBUTAMIDE; CHLORPROPAMIDE; GLYCYCLAMIDE; TOLCYCLAMIDE; METAHEXAMIDE; TOLAZAMIDE; TOLBUTAMIDE; GLIBENCLAMIDE; GLYBURIDE; GLIBORNURIDE; GLICLAZIDE; GLIPIZIDE; GLIQUIDONE; GLISOXEPIDE; GLYCLOPYRAMIDE; GLIMEPIRIDE,,365 days before index (exclusion); after index (incident diabetes)
+Meglitinide,Exclusion; incident diabetes (censor_diab),generic name,REPAGLINIDE; NATEGLINIDE,,365 days before index (exclusion); after index (incident diabetes)
+Dulaglutide,Exclusion,generic name,DULAGLUTIDE,,365 days before index
+Exenatide,Exclusion,generic name,EXENATIDE,,365 days before index
+Lixisenatide,Exclusion,generic name,LIXISENATIDE,,365 days before index
+Semaglutide (injectable),Exposure; exclusion (baseline use); treatment switch,NDC-11,,see code_list_ndc.csv,index window 8 Nov 2023 to 30 Nov 2025
+Tirzepatide,Exposure; exclusion (baseline use); treatment switch,NDC-11,,see code_list_ndc.csv,index window 8 Nov 2023 to 30 Nov 2025
+Liraglutide,Exclusion (baseline use); treatment switch,NDC-11,,see code_list_ndc.csv,365 days before index (exclusion); follow-up (switch)
+Other obesity medication,Exclusion (baseline use); treatment switch,NDC-11,,see code_list_ndc.csv,365 days before index (exclusion); follow-up (switch)

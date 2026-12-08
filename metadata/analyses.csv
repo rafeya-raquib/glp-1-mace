@@ -1,0 +1,12 @@
+﻿tag,analysis,difference_from_main,weights,published_item
+main,Main analysis (per protocol),,Stabilized treatment weights x time-varying censoring weights (discontinuation and switch),Figures 3-4; Online Tables 5-10; Online Figures 1-5
+itt,Intention to treat,No censoring at discontinuation or switch,Stabilized treatment weights only,Online Figure 6
+90day,Follow-up from day 90,Follow-up starts 90 days after the index date; earlier events excluded,As main,Online Figures 7-8; Online Table 12
+primaryoutcome,Primary inpatient claims,"Stroke, MI and HF/UA from inpatient claims, primary diagnosis position",As main,Online Figure 9
+anyind,Any indication,"Index drug for any indication (Ozempic and Mounjaro included, not only Wegovy and Zepbound)",As main,Online Figure 10
+censor_diab,Censoring at diabetes onset,Follow-up censored at incident diabetes,As main,Online Figure 11
+excl_mort,Non-fatal outcomes,Death not counted in the composite outcomes; follow-up censored at death,As main,Online Figure 12
+discont_60,60-day grace period,Discontinuation defined with a 60-day grace period (main: 90 days),As main,Online Figure 13
+cov_ipcw,Loss of insurance coverage,Adds a time-varying censoring weight for loss of insurance coverage,As main + loss-of-coverage censoring weight,Online Figure 14
+all_settings,Inpatient or outpatient claims,"Stroke and MI from any claim in any setting, any diagnosis position",As main,Online Figure 15
+tvc,Time-varying effect (post hoc),Cox model with a treatment by log-time interaction,As main,Online Table 11

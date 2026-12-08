@@ -1,0 +1,64 @@
+dataset,variable,label,type,values,derivation
+Analysis file (one row per patient),PATIENT_ID,De-identified patient identifier,string,,Komodo Health identifier; not shared
+Analysis file (one row per patient),index_date,Index date,date,8 Nov 2023 to 30 Nov 2025,First paid fill of semaglutide or tirzepatide in the index window
+Analysis file (one row per patient),index_med,Index drug,string,Semaglutide; Tirzepatide,Drug of the index fill
+Analysis file (one row per patient),indication,Product of the index fill,string,Wegovy; Zepbound; Ozempic; Mounjaro,From the NDC of the index fill; the main analysis keeps Wegovy and Zepbound
+Analysis file (one row per patient),treatment,Treatment arm,binary,1 = semaglutide; 0 = tirzepatide,From index_med; a hazard ratio above 1 means a higher hazard on semaglutide
+Analysis file (one row per patient),year,Index year,categorical,2023; 2024; 2025,Calendar year of index_date
+Analysis file (one row per patient),age_group,Age group (years),categorical,35-44; 45-54; 55-64; 65-74; 75-84 (coded by lower bound),Age at index
+Analysis file (one row per patient),gender,Sex,categorical,Female; Male,Patient summary; missing or unknown excluded
+Analysis file (one row per patient),race_eth,Race and ethnicity,categorical,White; Black or African American; Hispanic or Latino; Asian or Pacific Islander; Other; Unknown; Missing,Komodo race and ethnicity table
+Analysis file (one row per patient),bmi_group,Body mass index category (kg/m2),categorical,27-29.9; 30-34.9; 35-39.9; >= 40 (coded 25; 30; 35; 40),From Z68 codes in the 365 days before index; BMI below 27 excluded
+Analysis file (one row per patient),region_num,US Census region,categorical,Midwest; Northeast; South; West,From state of residence; missing excluded
+Analysis file (one row per patient),insure,Insurance type,categorical,Commercial; Medicaid; Medicare,Plan in force on the index date; missing excluded
+Analysis file (one row per patient),ind_pad_cov,Peripheral artery disease,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_mi_cov,Myocardial infarction,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_strk_cov,Stroke or other cerebrovascular disease,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_hyp_cov,Hypertension,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_dys_cov,Dyslipidemia,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_af_cov,Atrial fibrillation,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_ang_cov,Angina,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_hf_cov,Heart failure,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_ckd_cov,Chronic kidney disease,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_cm_cov,Cardiomyopathy,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_ca_cov,Coronary atherosclerosis,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_vt_cov,Venous thromboembolism,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_ed_cov,Edema,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_copd_cov,Chronic obstructive pulmonary disease,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_osa_cov,Obstructive sleep apnea,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_can_cov,Cancer,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_thy_cov,Thyroid disease,binary,0/1,Diagnosis in the 365 days before index through index date
+Analysis file (one row per patient),ind_emerg_cov,Emergency department visit,binary,0/1,Any emergency service in the 365 days before index through index date
+Analysis file (one row per patient),hosp_bin,Hospital admissions,categorical,0 = none; 1 = one; 2 = two to four; 3 = five or more,Distinct admission dates in the 365 days before index through index date
+Analysis file (one row per patient),statin_ind_wo,Statin use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),beta_ind_wo,Beta blocker use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),arb_ind_wo,Angiotensin receptor blocker use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),thia_ind_wo,Thiazide diuretic use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),calc_ind_wo,Calcium channel blocker use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),ace_ind_wo,ACE inhibitor use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),metformin_washout,Metformin use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),sglt2_washout,SGLT2 inhibitor use,binary,0/1,Any fill in the 365 days before index
+Analysis file (one row per patient),out_<outcome>,Outcome event during follow-up,binary,0/1,First event on or before the end of follow-up for that outcome
+Analysis file (one row per patient),days_<outcome>,Follow-up time (days),integer,1 to 365 in analysis,Index date to end_<outcome>; analyses cap follow-up at 365 days
+Analysis file (one row per patient),end_<outcome>,End of follow-up,date,,"First of the outcome, discontinuation, switch, loss of coverage, bariatric surgery and 30 Apr 2026"
+Analysis file (one row per patient),censor_d_<outcome>,Censored for treatment discontinuation,binary,0/1,Days of supply exhausted plus a 90-day grace period (60 days in discont_60) with no refill
+Analysis file (one row per patient),censor_s_<outcome>,Censored for treatment switch,binary,0/1,"First fill of the other study drug, liraglutide or another obesity medication"
+Analysis file (one row per patient),censor_e_<outcome>,Censored for loss of coverage,binary,0/1,End of continuous medical and pharmacy enrollment
+Analysis file (one row per patient),ps,Propensity score,numeric,0 to 1,Logistic model of treatment on the baseline covariates above
+Analysis file (one row per patient),iptw,Inverse probability of treatment weight,numeric,> 0,Stabilized by the marginal probability of the treatment received
+Weighted analysis data (outcome x patient x 30-day interval),tk,Interval start (days since index),integer,0; 30; ...; 360,Follow-up split into 30-day intervals
+Weighted analysis data (outcome x patient x 30-day interval),t0,Start of the row's time at risk (days),numeric,,"Counting-process interval (t0, t1]"
+Weighted analysis data (outcome x patient x 30-day interval),t1,End of the row's time at risk (days),numeric,,"Counting-process interval (t0, t1]"
+Weighted analysis data (outcome x patient x 30-day interval),dd,Outcome event in the interval,binary,0/1,
+Weighted analysis data (outcome x patient x 30-day interval),ex,Person-time in the interval (days),numeric,,t1 - t0
+Weighted analysis data (outcome x patient x 30-day interval),ipcw,Inverse probability of censoring weight,numeric,> 0,"Cumulative product over earlier intervals; arm-specific pooled logistic models for discontinuation and switch"
+Weighted analysis data (outcome x patient x 30-day interval),w,Analysis weight,numeric,> 0,iptw x ipcw
+Outcome suffixes,m5,Revised 5-point MACE (primary outcome),,,"Stroke, myocardial infarction, hospitalization for heart failure or unstable angina, coronary revascularization, or all-cause death"
+Outcome suffixes,m3,Revised 3-point MACE,,,"Stroke, myocardial infarction, or all-cause death"
+Outcome suffixes,strk,Stroke,,,
+Outcome suffixes,mi,Myocardial infarction,,,
+Outcome suffixes,hosp,Hospitalization for heart failure or unstable angina,,,
+Outcome suffixes,cr,Coronary revascularization,,,
+Outcome suffixes,mort,All-cause death,,,
+Dose summary (one row per patient),mode_mg,Most frequently filled dose of the index drug (mg),numeric,,Fills during 5-point MACE follow-up; defined for patients with more than one fill; the higher dose if tied
+Dose summary (one row per patient),max_dose_count,Ever filled the highest dose in the arm,binary,0/1,Semaglutide 2.4 mg; tirzepatide 15 mg
