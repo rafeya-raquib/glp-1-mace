@@ -3,8 +3,11 @@
 Metadata and results for the article below, a target trial emulation comparing initiators of semaglutide (Wegovy) and tirzepatide (Zepbound) on major adverse cardiovascular events, among adults with overweight or obesity and established atherosclerotic cardiovascular disease, without diabetes. The study uses Komodo Health claims.
 
 **Article:** Aubrac G, et al. Cardiovascular Outcomes in Semaglutide Versus Tirzepatide Users With Obesity and Atherosclerotic Disease: A Target Trial Emulation. *Diabetes, Obesity and Metabolism*. 2026. https://doi.org/10.1111/dom.71550
+
 **Funding:** Robert Wood Johnson Foundation (grant no. 81311) and American Heart Association (award 25GLP1434734)
+
 **Contact:** Gwen Aubrac (gaubrac@bu.edu)
+
 **License:** MIT (see `LICENSE`). The license covers the files in this deposit; the article is published separately under CC BY-NC.
 
 ## What is and is not in this deposit
